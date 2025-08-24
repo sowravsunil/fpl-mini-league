@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FPL Mini‑League — Prove It</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --card: #121821;
+      --muted: #9fb0c3;
+      --text: #eaf2ff;
+      --accent: #08e36e; /* green arrow vibes */
+      --accent-2: #7aa9ff; /* subtle blue */
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(600px at 80% 20%, rgba(236,223,204,0.08), transparent 70%),
+        radial-gradient(500px at 15% 80%, rgba(105,117,101,0.12), transparent 70%),
+        radial-gradient(400px at 90% 10%, rgba(8,227,110,0.08), transparent 70%),
+        radial-gradient(400px at 10% 90%, rgba(8,227,110,0.06), transparent 70%),
+        var(--bg);
+      line-height:1.6;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+
+    /* Header */
+    header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(160%) blur(10px); background:rgba(11,15,20,.7); border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:12px 0}
+    .brand{font-weight:800; letter-spacing:.4px}
+    nav ul{list-style:none; display:flex; gap:10px; margin:0; padding:0}
+    nav a{display:block; padding:8px 12px; border-radius:8px; color:var(--muted); font-weight:600}
+    nav a.active, nav a:hover{color:var(--text); background:rgba(255,255,255,.06)}
+
+    /* Hero */
+    .hero{padding:64px 0 32px}
+    .tag{display:inline-block; padding:6px 10px; border:1px solid rgba(255,255,255,.12); border-radius:999px; color:var(--muted); font-size:13px}
+    .h1{font-size: clamp(28px, 5vw, 48px); line-height:1.1; margin:14px 0 8px; font-weight:800}
+    .lede{font-size: clamp(16px, 2.4vw, 20px); color:var(--muted)}
+    .cta-row{display:flex; gap:12px; margin-top:20px; flex-wrap:wrap}
+    .btn{padding:12px 16px; border-radius:12px; font-weight:700; display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(255,255,255,.12)}
+    .btn.primary{background:linear-gradient(90deg, var(--accent), #39ffa6); color:#03220f; border:none}
+    .btn.secondary{background:rgba(255,255,255,.04); color:var(--text)}
+
+    /* Sections */
+    section{padding:64px 0}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:24px}
+    h2{font-size: clamp(22px, 3.8vw, 32px); margin:0 0 12px}
+    p{margin:0 0 12px}
+    .list{display:grid; gap:10px}
+    .list li{background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.06); padding:12px 14px; border-radius:12px}
+
+    .split{display:grid; grid-template-columns:1.1fr .9fr; gap:22px}
+    @media (max-width: 860px){ .split{grid-template-columns:1fr} }
+
+    .cta-note{color:var(--muted); font-weight:600; margin-top:8px}
+
+    footer{padding:56px 0; color:var(--muted); text-align:center}
+    .sep{height:1px; background:rgba(255,255,255,.08); margin:40px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">FPL Mini‑League</div>
+      <nav>
+        <ul>
+          <li><a class="nav-link active" href="#what">What</a></li>
+          <li><a class="nav-link" href="#why">Why</a></li>
+          <li><a class="nav-link" href="#how">How</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <span class="tag">Friends only • Banter encouraged</span>
+      <h1 class="h1">Think you know football? Prove it. <span style="opacity:.7">(Spoiler: you don’t.)</span></h1>
+      <p class="lede">No more shouting at the TV. Build your squad, join our mini‑league, and let the green arrows do the talking.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#how">Get started</a>
+        <a class="btn secondary" href="#why">Why join?</a>
+      </div>
+    </section>
+
+    <div class="sep container"></div>
+
+    <!-- WHAT -->
+    <section id="what" class="container">
+      <div class="split">
+        <div class="card">
+          <h2>Welcome to Fantasy Premier League</h2>
+          <p>Build your own squad of real Premier League players and score points based on what they do on the pitch — goals, assists, clean sheets, bonus points, the lot.</p>
+          <p>No, you’re not Gary Neville or Jamie Carragher. The pundit hat is off.</p>
+          <p>No more shouting at the TV. Time to put your “expert” brain to the test. Don’t worry, the budget’s fake — you’ll only lose your dignity.</p>
+          <p class="cta-note">👉 Scroll down if you dare.</p>
+        </div>
+        <div class="card">
+          <h2>The Format (quickly)</h2>
+          <ul class="list">
+            <li>Pick 15 players within a £100m budget</li>
+            <li>Start 11 each week & choose a captain</li>
+            <li>Points = real match performance</li>
+            <li>Make transfers, chase form, avoid traps</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep container"></div>
+
+    <!-- WHY -->
+    <section id="why" class="container">
+      <div class="card">
+        <h2>The reason your weekly chats are about to get spicy.</h2>
+        <p>Our mini‑league isn’t about winning prizes. It’s about unfiltered bragging rights and an emotional rollercoaster your therapist would be proud of.</p>
+        <ul class="list" style="margin-top:12px">
+          <li>Triple‑captain your goalkeeper. He scores a screamer. You’re top.</li>
+          <li>Your captain blanks. Your club wins. You’re gutted.</li>
+          <li>You punt on a random differential. Boom. Weekly winner.</li>
+        </ul>
+        <p class="cta-note">👉 Still think you’re the smartest one in the group? Prove it.</p>
+      </div>
+    </section>
+
+    <div class="sep container"></div>
+
+    <!-- HOW -->
+    <section id="how" class="container">
+      <div class="split">
+        <div class="card">
+          <h2>You don’t get a red or blue pill. Just a green arrow.</h2>
+          <p>Ready to stop spectating and start managing? Here’s the plan:</p>
+          <ul class="list" style="margin-top:12px">
+            <li><strong>Step 1: Build your squad.</strong> 15 players. £100m budget. Choose wisely.</li>
+            <li><strong>Step 2: Join our mini‑league.</strong> Create your team on the official FPL site, then say the word. You’ll be welcomed appropriately.</li>
+            <li><strong>Step 3: Talk endless smack.</strong> Weekly. In the group chat. Non‑stop.</li>
+          </ul>
+          <p>At least once, don’t be you. Be responsible. Create your team. The clock is ticking.</p>
+          <p class="cta-note">👉 The deadline waits for no one. Get moving.</p>
+        </div>
+        <div class="card">
+          <h2>Join the mini‑league</h2>
+          <p>Click below to join directly — no excuses. Or copy the code if you need it.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="https://fantasy.premierleague.com/leagues/auto-join/gzn7j2" target="_blank" rel="noopener">Join League</a>
+            <button class="btn secondary" onclick="copyCode()">Copy Code</button>
+          </div>
+          <p id="copyMsg" class="cta-note" style="display:none;">✅ League code copied: <strong>gzn7j2</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Built for friends. Banter mandatory. © <span id="year"></span></div>
+  </footer>
+
+  <script>
+    // Active nav link on scroll
+    const links = document.querySelectorAll('.nav-link');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href')));
+    const setActive = () => {
+      const y = window.scrollY + 120; // offset for sticky header
+      let idx = 0;
+      sections.forEach((sec, i) => { if (sec && sec.offsetTop <= y) idx = i; });
+      links.forEach(l => l.classList.remove('active'));
+      links[idx]?.classList.add('active');
+    };
+    document.addEventListener('scroll', setActive);
+    window.addEventListener('load', () => { setActive(); document.getElementById('year').textContent = new Date().getFullYear(); });
+  
+  function copyCode(){
+    try {
+      navigator.clipboard.writeText("gzn7j2");
+      const el = document.getElementById("copyMsg");
+      if (el) el.style.display = "block";
+    } catch (e) {
+      alert("Copy failed. Code: gzn7j2");
+    }
+  }
+  </script>
+</body>
+</html>
